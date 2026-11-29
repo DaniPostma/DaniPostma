@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e1b4b,100:312e81&height=200&section=header&text=Dani%20Postma&fontSize=52&fontColor=f8fafc&fontAlignY=38&desc=AI%20Orchestrator%20%7C%20The%20Netherlands%20%F0%9F%87%B3%F0%9F%87%B1&descSize=18&descAlignY=60&descColor=94a3b8" width="100%" />
 
 <a href="https://github.com/DaniPostma">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=818CF8&center=true&vCenter=true&width=640&lines=AI+Orchestrator+from+the+Netherlands+%F0%9F%87%B3%F0%9F%87%B1;Multi-Agent+Systems+%26+Autonomous+Runtimes;From+Bare-Metal+x86_64+to+Full-Stack+AI;Big+Dreams.+Relentless+Execution." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=818CF8&center=true&vCenter=true&width=640&lines=AI+Orchestrator+from+the+Netherlands+%F0%9F%87%B3%F0%9F%87%B1;Multi-Agent+Systems+%26+Autonomous+Runtimes;Systems+Thinking+%26+Full-Stack+AI;Big+Dreams.+Relentless+Execution." alt="Typing SVG" />
 </a>
 
 <br />
@@ -23,10 +23,10 @@ name: Dani Postma
 role: AI Orchestrator
 location: The Netherlands 🇳🇱
 mindset: Big dreams, systems thinking, ship fast
-spectrum: Bare-metal & OS internals ──▶ Autonomous multi-agent AI & full-stack apps
+spectrum: Systems engineering ──▶ Autonomous multi-agent AI & full-stack apps
 ```
 
-I'm an **AI Orchestrator from the Netherlands** with big dreams — building at the intersection of **multi-agent systems**, **tool-use runtimes**, and **low-level systems engineering**. Whether it's wiring up autonomous LLM workflows, browser/computer-use agents, and full-stack interfaces, or dropping down to C, C++20, and x86_64 assembly, I love understanding and orchestrating every layer of the stack.
+I'm an **AI Orchestrator from the Netherlands** with big dreams — building at the intersection of **multi-agent systems**, **tool-use runtimes**, and **full-stack engineering**. Whether it's wiring up autonomous LLM workflows, browser/computer-use agents, and modern interfaces, or dropping down to C and C++20, I love understanding and orchestrating every layer of the stack.
 
 ---
 
@@ -47,7 +47,6 @@ I'm an **AI Orchestrator from the Netherlands** with big dreams — building at 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 ![C++](https://img.shields.io/badge/C%2B%2B20-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Assembly](https://img.shields.io/badge/x86__64_ASM-654FF0?style=for-the-badge&logo=assemblyscript&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 
@@ -73,7 +72,6 @@ I'm an **AI Orchestrator from the Netherlands** with big dreams — building at 
 
 #### Systems & Tooling
 ![CMake](https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white)
-![GCC](https://img.shields.io/badge/GCC_%2F_NASM-334155?style=for-the-badge&logo=gnu&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![pnpm](https://img.shields.io/badge/pnpm-F69220?style=for-the-badge&logo=pnpm&logoColor=white)
 ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)
